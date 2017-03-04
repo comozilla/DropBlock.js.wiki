@@ -1,1 +1,1 @@
-Welcome to the DropBlock.js wiki!
+「DropBlock.js wiki」へようこそ!
